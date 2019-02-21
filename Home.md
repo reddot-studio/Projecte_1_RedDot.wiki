@@ -24,7 +24,7 @@ These are the 5 different sections in which we are going to structure our resear
 ***
 ## RedDot Team
 <p align="center">
-<b>RedDot is composed by 4 members: </b><br/><br/>
+<b>RedDot is formed by 4 members: </b><br/><br/>
 Jordi Pardo Gutiérrez //Github User: @Kansas94 //Responsibility: ?   <br/>
 Bernat Casañas Masip //Github User: @BernatCasanas //Responsibility: ?  <br/>
 Miquel Suau González //Github User: @MayKoder //Responsibility: ?  <br/>
