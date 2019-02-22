@@ -2,7 +2,7 @@
 ###### By RedDot Team 
 ***
 
-
+[Game analysis xd](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)
 <img src="https://pcfightinggames.net/wp-content/uploads/2017/05/Art-of-fighting-title-screen.jpg">
 <br/>
 
