@@ -15,13 +15,12 @@ But anyways, first of all, we're gonna focus on researching different aspects of
 ***
 ## Index Of Sections
 These are the 5 different sections in which we are going to structure our research and analysis of the videogame. <br/><br/> 
-<ol>
-<li>[General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)<li\>
-<ol\>
-* Design
-* UI
-* Audio
-* Art
+
+* [General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)
+* [Design](https://github.com/MayKoder/Projecte_1_RedDot/wiki/2.-Design)
+* [UI](https://github.com/MayKoder/Projecte_1_RedDot/wiki/3.-UI)
+* [Audio](https://github.com/MayKoder/Projecte_1_RedDot/wiki/4.-Audio)
+* [Art](https://github.com/MayKoder/Projecte_1_RedDot/wiki/5.-Art)
 
 ***
 ## RedDot Team
