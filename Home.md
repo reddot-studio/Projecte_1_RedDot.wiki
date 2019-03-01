@@ -2,11 +2,6 @@
 ###### By RedDot Team 
 ***
 
-[Game analysis xd](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)
-<img src="https://pcfightinggames.net/wp-content/uploads/2017/05/Art-of-fighting-title-screen.jpg">
-<br/>
-
-
 Art Of Fighting is an arcade fighting genre videogame which was released in the 1992 being the first of the three posterior releases of the saga: Art Of Fighting II in 1994 and Art Of Fighting III in 1996. Art Of Fighting I was initially realeased for the platform NeoGeo, a japanese arcade system board counting with its version for home console and arcade cabinet.<br/><br/>
 Now, in 2019, our team is about to tribute the first release of this saga with a helping hand of MAME programs (Multiple Arcade Machine Emulator) and Integrated Development Environments such as <i>Microsoft Visual Studio</i> with the aim of recreating a completely functional version of AoF I <br/><br/> 
 But anyways, first of all, we're gonna focus on researching different aspects of Art Of Fighting before we get to work with the coding. <br/><br/>
