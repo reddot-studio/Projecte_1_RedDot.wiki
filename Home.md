@@ -16,9 +16,9 @@ But anyways, first of all, we're gonna focus on researching different aspects of
 ## Index Of Sections
 These are the 5 different sections in which we are going to structure our research and analysis of the videogame. <br/><br/> 
 <ol>
-<li>Hola<li\>
+<li>[General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)<li\>
 <ol\>
-[General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)* Design
+* Design
 * UI
 * Audio
 * Art
