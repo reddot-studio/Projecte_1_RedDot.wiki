@@ -1,3 +1,7 @@
+# RedDot Team
+
+BREU INTRODUCCIO DE L'EQUIP!
+
 # Art Of Figthing
 ###### By RedDot Team 
 ***
