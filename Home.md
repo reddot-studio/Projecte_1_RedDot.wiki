@@ -2,7 +2,18 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/Logoprojecte.PNG"> <br/>
 </p>
-BREU INTRODUCCIO DE L'EQUIP!
+RedDot is an on-going project working team due to "Projecte I" subject in CITM University: Videogames Design & Developments degree. <br>
+Our current aim is to recreate an arcade fighting videogame called Art Of Fighting using SDL2 for our subject final project. <br> <br>
+<p align="center">
+<b>RedDot is formed by 4 members: </b><br/><br/>
+Jordi Pardo Gutiérrez //Github User: @Kansas94 //Responsibility: ?   <br/>
+Bernat Casañas Masip //Github User: @BernatCasanas //Responsibility: ?  <br/>
+Miquel Suau González //Github User: @MayKoder //Responsibility: ?  <br/>
+Eudald Garrofé Flix //Github User:  @Hevne //Responsibility: ? <br/>
+//AQUI VA UNA FOTO TOWAPA DE NOHOTROH\\
+</p>
+
+***
 
 # Art Of Figthing
 ###### By RedDot Team 
@@ -15,7 +26,7 @@ But anyways, first of all, we're gonna focus on researching different aspects of
 
 ***
 ## Index Of Sections
-These are the 5 different sections in which we are going to structure our research and analysis of the videogame. <br/><br/> 
+These are the 5 different sections in which we are going to structure our research and analysis of the videogame. <br/>
 
 * [General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)
 * [Design](https://github.com/MayKoder/Projecte_1_RedDot/wiki/2.-Design)
@@ -23,13 +34,5 @@ These are the 5 different sections in which we are going to structure our resear
 * [Audio](https://github.com/MayKoder/Projecte_1_RedDot/wiki/4.-Audio)
 * [Art](https://github.com/MayKoder/Projecte_1_RedDot/wiki/5.-Art)
 
-***
-## RedDot Team
-<p align="center">
-<b>RedDot is formed by 4 members: </b><br/><br/>
-Jordi Pardo Gutiérrez //Github User: @Kansas94 //Responsibility: ?   <br/>
-Bernat Casañas Masip //Github User: @BernatCasanas //Responsibility: ?  <br/>
-Miquel Suau González //Github User: @MayKoder //Responsibility: ?  <br/>
-Eudald Garrofé Flix //Github User:  @Hevne //Responsibility: ? <br/>
-//AQUI VA UNA FOTO TOWAPA DE NOHOTROH\\
-</p>
+
+
