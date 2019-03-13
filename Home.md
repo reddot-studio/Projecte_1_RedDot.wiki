@@ -1,5 +1,7 @@
 # RedDot Team
-
+<p align="center">
+<img src="https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/Logoprojecte.PNG"> <br/>
+</p>
 BREU INTRODUCCIO DE L'EQUIP!
 
 # Art Of Figthing
