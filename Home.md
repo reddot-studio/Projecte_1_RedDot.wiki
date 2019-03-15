@@ -24,9 +24,11 @@ Now, in 2019, our team is about to tribute the first release of this saga with a
 But anyways, first of all, we're gonna focus on researching different aspects of Art Of Fighting before we get to work with the coding. <br/><br/>
 
 
+__*We don't own any of the images, music or fx that are included in our wiki project. All the rights are reserved to SNK and Hiroshi Tanaka as the owners of Art Of Fighting I and SNK Fandom wiki.*__
+
 ***
 ## Index Of Sections
-These are the 5 different sections in which we are going to structure our research and analysis of the videogame. <br/>
+These are the 5 different sections in which we are going to structure our research and analysis of the videogame. Feel free to navigate through them: <br/>
 
 * [General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)
 * [Design](https://github.com/MayKoder/Projecte_1_RedDot/wiki/2.-Design)
