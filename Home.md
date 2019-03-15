@@ -24,7 +24,7 @@ Now, in 2019, our team is about to tribute the first release of this saga with a
 But anyways, first of all, we're gonna focus on researching different aspects of Art Of Fighting before we get to work with the coding. <br/><br/>
 
 
-__*We don't own any of the images, music or fx that are included in our wiki project. All the rights are reserved to SNK and Hiroshi Tanaka as the owners of Art Of Fighting I and SNK Fandom wiki.*__
+__*We don't own any of the images, music or fx related with Art Of Fighting I that are included in our wiki project. All the rights are reserved to SNK and Hiroshi Tanaka as the right owners of the game.*__
 
 ***
 ## Index Of Sections
