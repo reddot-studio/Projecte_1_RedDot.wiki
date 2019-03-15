@@ -10,7 +10,7 @@ Jordi Pardo Gutiérrez //Github User: @Kansas94 //Responsibility: Art   <br/>
 Bernat Casañas Masip //Github User: @BernatCasanas //Responsibility: Design & UI  <br/>
 Miquel Suau González //Github User: @MayKoder //Responsibility: God Coder  <br/>
 Eudald Garrofé Flix //Github User:  @Hevne //Responsibility: Audio & General Analysis <br/>
-![](https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/fotogrup.jpg)
+<img src="https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/fotogrup.jpg" width=600>
 </p>
 
 ***
