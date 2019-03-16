@@ -6,10 +6,10 @@ RedDot is an on-going project working team due to "Projecte I" subject in CITM U
 Our current aim is to recreate an arcade fighting videogame called Art Of Fighting using SDL2 for our subject final project. <br> <br>
 <p align="center">
 <b>RedDot is formed by 4 members: </b><br/><br/>
-Jordi Pardo Gutiérrez //Github User: @Kansas94 //Responsibility: Art   <br/>
+Jordi Pardo Gutiérrez //Github User: @Kansas94 //Responsibility: Art  <br/>
 Bernat Casañas Masip //Github User: @BernatCasanas //Responsibility: Design & UI  <br/>
 Miquel Suau González //Github User: @MayKoder //Responsibility: God Coder  <br/>
-Eudald Garrofé Flix //Github User:  @Hevne //Responsibility: Audio & General Analysis <br/>
+Eudald Garrofé Flix //Github User:  @Hevne //Responsibility: Audio, General Analysis & Wiki Polisher <br/>
 <img src="https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/fotogrup.jpg" width=600>
 </p>
 
