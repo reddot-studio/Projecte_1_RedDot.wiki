@@ -28,13 +28,13 @@ __*We don't own any of the images, music or fx related with Art Of Fighting I th
 
 ***
 # References
-[Strategy Wiki](https://strategywiki.org)
-[Wikipedia](https://es.wikipedia.org)
-[SNK Fandom](https://snk.fandom.com/es/wiki/Portada)
-[WinKawaks](https://www.winkawaks.org/)
-[Neo Geo Forum](http://www.neo-geo.com/forums/)
-[Wiki NeoGeo](https://wiki.neogeodev.org/index.php?title=Framerate)
-[Mame E2J](http://www.e2j.net/downloads.html)
+[Strategy Wiki](https://strategywiki.org) <br>
+[Wikipedia](https://es.wikipedia.org)<br>
+[SNK Fandom](https://snk.fandom.com/es/wiki/Portada)<br>
+[WinKawaks](https://www.winkawaks.org/)<br>
+[Neo Geo Forum](http://www.neo-geo.com/forums/)<br>
+[Wiki NeoGeo](https://wiki.neogeodev.org/index.php?title=Framerate)<br>
+[Mame E2J](http://www.e2j.net/downloads.html)<br>
 
 ***
 ## Index Of Sections
