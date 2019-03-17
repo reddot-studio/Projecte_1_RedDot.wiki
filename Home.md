@@ -40,11 +40,11 @@ __*We don't own any of the images, music or fx related with Art Of Fighting I th
 ## Index Of Sections
 These are the 5 different sections in which we are going to structure our research and analysis of the videogame. Feel free to navigate through them: <br/>
 
-* [General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis)
-* [Design](https://github.com/MayKoder/Projecte_1_RedDot/wiki/2.-Design)
-* [UI](https://github.com/MayKoder/Projecte_1_RedDot/wiki/3.-UI)
-* [Audio](https://github.com/MayKoder/Projecte_1_RedDot/wiki/4.-Audio)
-* [Art](https://github.com/MayKoder/Projecte_1_RedDot/wiki/5.-Art)
+* [General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis) <br>
+* [Design](https://github.com/MayKoder/Projecte_1_RedDot/wiki/2.-Design)<br>
+* [UI](https://github.com/MayKoder/Projecte_1_RedDot/wiki/3.-UI)<br>
+* [Audio](https://github.com/MayKoder/Projecte_1_RedDot/wiki/4.-Audio)<br>
+* [Art](https://github.com/MayKoder/Projecte_1_RedDot/wiki/5.-Art)<br>
 
 
 
