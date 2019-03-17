@@ -27,6 +27,16 @@ But anyways, first of all, we're gonna focus on researching different aspects of
 __*We don't own any of the images, music or fx related with Art Of Fighting I that are included in our wiki project. All the rights are reserved to SNK and Hiroshi Tanaka as the fair owners of the game.*__
 
 ***
+# References
+[Strategy Wiki](https://strategywiki.org)
+[Wikipedia](https://es.wikipedia.org)
+[SNK Fandom](https://snk.fandom.com/es/wiki/Portada)
+[WinKawaks](https://www.winkawaks.org/)
+[Neo Geo Forum](http://www.neo-geo.com/forums/)
+[Wiki NeoGeo](https://wiki.neogeodev.org/index.php?title=Framerate)
+[Mame E2J](http://www.e2j.net/downloads.html)
+
+***
 ## Index Of Sections
 These are the 5 different sections in which we are going to structure our research and analysis of the videogame. Feel free to navigate through them: <br/>
 
