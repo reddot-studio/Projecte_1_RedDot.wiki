@@ -1,6 +1,6 @@
 # RedDot Team
 <p align="center">
-<img src="https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/Logoprojecte.PNG"> <br/>
+<img src="https//raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/Logoprojecte.PNG"> <br/>
 </p>
 RedDot is an on-going project working team due to "Projecte I" subject in CITM University: Videogames Design & Developments degree. <br>
 Our current aim is to recreate an arcade fighting videogame called Art Of Fighting using SDL2 for our subject final project. <br> <br>
