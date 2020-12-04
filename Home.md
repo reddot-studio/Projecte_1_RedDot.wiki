@@ -1,6 +1,6 @@
 # RedDot Team
 <p align="center">
-<img src="https//raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/Logoprojecte.PNG"> <br/>
+<img src="https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/Logoprojecte.PNG"> <br/>
 </p>
 RedDot is an on-going project working team due to "Projecte I" subject in CITM University: Videogames Design & Developments degree. <br>
 Our current aim is to recreate an arcade fighting videogame called Art Of Fighting using SDL2 for our subject final project. <br> <br>
@@ -10,7 +10,7 @@ Our current aim is to recreate an arcade fighting videogame called Art Of Fighti
 * Bernat Casañas Masip. Github User: [@BernatCasanas](https://github.com/Berniix). Responsibility: Design & UI  <br/>
 * Miquel Suau González. Github User: [@MayKoder](https://github.com/MayKoder). Responsibility: God Coder  <br/>
 * Eudald Garrofé Flix. Github User:  [@Hevne](https://github.com/Hevne). Responsibility: Audio, General Analysis & Wiki Polisher <br/>
-<img src="https://raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/fotogrup.jpg" width=600>
+<img src="https:raw.githubusercontent.com/MayKoder/Projecte_1_RedDot/master/fotogrup.jpg" width=600>
 
 
 ***
